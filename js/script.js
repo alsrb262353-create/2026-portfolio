@@ -71,7 +71,7 @@ const projects = [
    title: '포트폴리오', type: '웹사이트',
    summary: '메뉴를 눌러 주문을 담고 총 수량과 결제금액을 확인합니다.',
    learn: '장바구니 배열, 합계 계산, localStorage 저장',
-   url: 'https://YOUR-ID.github.io/cafe-kiosk/' }
+   url: 'https://portfolio-phi-ivory-sndqalr8ju.vercel.app/' }
 ];
 
 /* ===== 영역 3. 카드 하나 만들기 =====
